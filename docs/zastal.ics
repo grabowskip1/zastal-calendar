@@ -1196,9 +1196,9 @@ BEGIN:VEVENT
 SUMMARY:King Szczecin – Zastal
 DTSTART:20270506T170000Z
 DTEND:20270506T191500Z
-DTSTAMP:20260930T221454Z
+DTSTAMP:20261205T202819Z
 UID:plk-223698@zastal-calendar
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 30 ko
  lejka\nGospodarze: King Szczecin\nGoście: Zastal Zielona Góra\nStatus: Z
@@ -1206,14 +1206,14 @@ DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 30 ko
  ejscowy: 2027-05-06 19:00 (Europe/Warsaw)\nPrzewidywany czas trwania: 2 go
  dz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223698/king-szczecin
  -vs-zastal-zielona-gora
-LAST-MODIFIED:20260930T221454Z
-LOCATION:Hala Enea Arena\, Szczecin\, ul. Szafera 3/5/7
+LAST-MODIFIED:20261205T202819Z
+LOCATION:Hala SDS 2.0\, Szczecin\, ul. Wąska 16
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://plk.pl/mecz/223698/king-szczecin-vs-zastal-zielona-gora
 X-AWAY-ID:769
-X-CONTENT-HASH:0066babeeee6042b1b1b37569f9df9a8ba2a193ef7e9fb1cfa7a24a3566
- d4285
+X-CONTENT-HASH:fba02ca8b0539e701159ae8bdacafdc244e61dfb843cb6def062767ea79
+ b77c2
 X-GAME-STATUS:scheduled
 X-HOME-ID:943
 X-SEASON:2026/2027

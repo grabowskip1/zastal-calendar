@@ -472,30 +472,30 @@ BEGIN:VEVENT
 SUMMARY:Energa Trefl Sopot – Zastal
 DTSTART:20261206T163000Z
 DTEND:20261206T184500Z
-DTSTAMP:20261020T170200Z
+DTSTAMP:20261206T202926Z
 UID:plk-223525@zastal-calendar
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 9 kol
  ejka\nGospodarze: Energa Trefl Sopot\nGoście: Zastal Zielona Góra\nStatu
- s: Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 223525\nCza
- s miejscowy: 2026-12-06 17:30 (Europe/Warsaw)\nPrzewidywany czas trwania: 
- 2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223525/energa-tr
- efl-sopot-vs-zastal-zielona-gora
-LAST-MODIFIED:20261020T170200Z
+ s: Zakończony\nStatus źródłowy: finished\nID źródłowe: 223525\nCzas
+  miejscowy: 2026-12-06 17:30 (Europe/Warsaw)\nPrzewidywany czas trwania: 2
+  godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223525/energa-tre
+ fl-sopot-vs-zastal-zielona-gora
+LAST-MODIFIED:20261206T202926Z
 LOCATION:Ergo Arena\, Sopot\, ul. Plac Dwóch Miast 1
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://plk.pl/mecz/223525/energa-trefl-sopot-vs-zastal-zielona-gora
 X-AWAY-ID:769
-X-CONTENT-HASH:6de1f447dd1942521576aae35b4bd15a902a2d13046fd6ff0bba2a58490
- ab4ca
-X-GAME-STATUS:scheduled
+X-CONTENT-HASH:9679fd21287f16ca1583cec8146b400a4424976fac93397dbf21a9793df
+ f39cf
+X-GAME-STATUS:finished
 X-HOME-ID:112
 X-SEASON:2026/2027
 X-SOURCE:plk
 X-SOURCE-ID:223525
-X-SOURCE-STATUS:scheduled
+X-SOURCE-STATUS:finished
 X-SOURCE-TIMEZONE:Europe/Warsaw
 END:VEVENT
 BEGIN:VEVENT

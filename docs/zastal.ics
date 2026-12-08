@@ -715,26 +715,26 @@ X-SOURCE-TIMEZONE:Europe/Warsaw
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Zastal – MKS Dąbrowa Górnicza
-DTSTART;VALUE=DATE:20270102
-DTEND;VALUE=DATE:20270103
-DTSTAMP:20261020T213613Z
+DTSTART:20270102T184500Z
+DTEND:20270102T210000Z
+DTSTAMP:20261208T015826Z
 UID:plk-223565@zastal-calendar
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 14 ko
  lejka\nGospodarze: Zastal Zielona Góra\nGoście: MKS Dąbrowa Górnicza\n
  Status: Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 223565
- \nGodzina do ustalenia (TBD). Data również może się zmienić.\nOficjal
- ne źródło: https://plk.pl/mecz/223565/zastal-zielona-gora-vs-mks-dabrow
- a-gornicza
-LAST-MODIFIED:20261020T213613Z
+ \nCzas miejscowy: 2027-01-02 19:45 (Europe/Warsaw)\nPrzewidywany czas trwa
+ nia: 2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223565/zast
+ al-zielona-gora-vs-mks-dabrowa-gornicza
+LAST-MODIFIED:20261208T015826Z
 LOCATION:Centrum Rekreacyjno-Sportowe\, Zielona Góra\, Sulechowska 41
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://plk.pl/mecz/223565/zastal-zielona-gora-vs-mks-dabrowa-gornicza
 X-AWAY-ID:1490
-X-CONTENT-HASH:7f009b2feaf63b7089d6bd787e13a8d244258b6bfe19f884aeeb646df37
- 8154e
+X-CONTENT-HASH:56123b52432139ca8f45ef517858b1107523b400311150e75747df634fc
+ 15e10
 X-GAME-STATUS:scheduled
 X-HOME-ID:769
 X-SEASON:2026/2027
@@ -745,26 +745,26 @@ X-SOURCE-TIMEZONE:Europe/Warsaw
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Energa Czarni Słupsk – Zastal
-DTSTART;VALUE=DATE:20270110
-DTEND;VALUE=DATE:20270111
-DTSTAMP:20260923T212940Z
+DTSTART:20270110T140000Z
+DTEND:20270110T161500Z
+DTSTAMP:20261208T015826Z
 UID:plk-223573@zastal-calendar
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 15 ko
  lejka\nGospodarze: Energa Czarni Słupsk\nGoście: Zastal Zielona Góra\nS
  tatus: Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 223573
- \nGodzina do ustalenia (TBD). Data również może się zmienić.\nOficjal
- ne źródło: https://plk.pl/mecz/223573/energa-czarni-slupsk-vs-zastal-zi
- elona-gora
-LAST-MODIFIED:20260923T212940Z
+ \nCzas miejscowy: 2027-01-10 15:00 (Europe/Warsaw)\nPrzewidywany czas trwa
+ nia: 2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223573/ener
+ ga-czarni-slupsk-vs-zastal-zielona-gora
+LAST-MODIFIED:20261208T015826Z
 LOCATION:Hala Gryfia\, Słupsk\, Szczecińska 99
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://plk.pl/mecz/223573/energa-czarni-slupsk-vs-zastal-zielona-gora
 X-AWAY-ID:769
-X-CONTENT-HASH:d172ddd4e7d18c13fcbb39c2398076bfc5dce55ef611245030d5fa13ddd
- d100d
+X-CONTENT-HASH:b46d4271d6a9c1f22ed0237a8623ccac50bf574bda3c87ba22923f46740
+ 9eeed
 X-GAME-STATUS:scheduled
 X-HOME-ID:8607
 X-SEASON:2026/2027
@@ -775,26 +775,26 @@ X-SOURCE-TIMEZONE:Europe/Warsaw
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Zastal – WKS Śląsk Wrocław
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-DTSTAMP:20261020T170200Z
+DTSTART:20270117T113000Z
+DTEND:20270117T134500Z
+DTSTAMP:20261208T015826Z
 UID:plk-223584@zastal-calendar
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 16 ko
  lejka\nGospodarze: Zastal Zielona Góra\nGoście: WKS Śląsk Wrocław\nSt
  atus: Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 223584\n
- Godzina do ustalenia (TBD). Data również może się zmienić.\nOficjalne
-  źródło: https://plk.pl/mecz/223584/zastal-zielona-gora-vs-wks-slask-wr
- oclaw
-LAST-MODIFIED:20261020T170200Z
+ Czas miejscowy: 2027-01-17 12:30 (Europe/Warsaw)\nPrzewidywany czas trwani
+ a: 2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223584/zastal
+ -zielona-gora-vs-wks-slask-wroclaw
+LAST-MODIFIED:20261208T015826Z
 LOCATION:Centrum Rekreacyjno-Sportowe\, Zielona Góra\, Sulechowska 41
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://plk.pl/mecz/223584/zastal-zielona-gora-vs-wks-slask-wroclaw
 X-AWAY-ID:110
-X-CONTENT-HASH:9b6f1bcddc194a359e650f1dda7365b8c24267994a07a111ae362f816d2
- 8ac41
+X-CONTENT-HASH:3891a6c56a0467c995e6c3b40a0d8433031ac160a5e1f7360cc13c201a9
+ ca1f1
 X-GAME-STATUS:scheduled
 X-HOME-ID:769
 X-SEASON:2026/2027
@@ -805,26 +805,26 @@ X-SOURCE-TIMEZONE:Europe/Warsaw
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Zastal – Energa Czarni Słupsk
-DTSTART;VALUE=DATE:20270125
-DTEND;VALUE=DATE:20270126
-DTSTAMP:20261106T192335Z
+DTSTART:20270125T180000Z
+DTEND:20270125T201500Z
+DTSTAMP:20261208T015826Z
 UID:plk-223593@zastal-calendar
-SEQUENCE:3
+SEQUENCE:4
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 17 ko
  lejka\nGospodarze: Zastal Zielona Góra\nGoście: Energa Czarni Słupsk\nS
  tatus: Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 223593
- \nGodzina do ustalenia (TBD). Data również może się zmienić.\nOficjal
- ne źródło: https://plk.pl/mecz/223593/zastal-zielona-gora-vs-energa-cza
- rni-slupsk
-LAST-MODIFIED:20261106T192335Z
+ \nCzas miejscowy: 2027-01-25 19:00 (Europe/Warsaw)\nPrzewidywany czas trwa
+ nia: 2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223593/zast
+ al-zielona-gora-vs-energa-czarni-slupsk
+LAST-MODIFIED:20261208T015826Z
 LOCATION:Centrum Rekreacyjno-Sportowe\, Zielona Góra\, Sulechowska 41
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://plk.pl/mecz/223593/zastal-zielona-gora-vs-energa-czarni-slupsk
 X-AWAY-ID:8607
-X-CONTENT-HASH:143b32b33b6b0c2e0f103fc8ec764c6774bd43126262d7b3afa9ed9b4d8
- 22c31
+X-CONTENT-HASH:382199996592ec4d84c14f2f4b68d47756a5db34e81a5df141eb2ddf27c
+ db538
 X-GAME-STATUS:scheduled
 X-HOME-ID:769
 X-SEASON:2026/2027
@@ -835,25 +835,26 @@ X-SOURCE-TIMEZONE:Europe/Warsaw
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Anwil Włocławek – Zastal
-DTSTART;VALUE=DATE:20270130
-DTEND;VALUE=DATE:20270131
-DTSTAMP:20260929T221418Z
+DTSTART:20270130T163000Z
+DTEND:20270130T184500Z
+DTSTAMP:20261208T015826Z
 UID:plk-223601@zastal-calendar
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 18 ko
  lejka\nGospodarze: Anwil Włocławek\nGoście: Zastal Zielona Góra\nStatu
- s: Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 223601\nGod
- zina do ustalenia (TBD). Data również może się zmienić.\nOficjalne ź
- ródło: https://plk.pl/mecz/223601/anwil-wloclawek-vs-zastal-zielona-gora
-LAST-MODIFIED:20260929T221418Z
+ s: Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 223601\nCza
+ s miejscowy: 2027-01-30 17:30 (Europe/Warsaw)\nPrzewidywany czas trwania: 
+ 2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223601/anwil-wlo
+ clawek-vs-zastal-zielona-gora
+LAST-MODIFIED:20261208T015826Z
 LOCATION:Hala Mistrzów\, Włocławek\, Chopina 8
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://plk.pl/mecz/223601/anwil-wloclawek-vs-zastal-zielona-gora
 X-AWAY-ID:769
-X-CONTENT-HASH:b6e1f6329ac1119c23b9db10e3589ab1572f7d8fd2cd016c57b7bc802bf
- c32d5
+X-CONTENT-HASH:e6fbfc6bc66fa9ee424e1c766fbf0e1aa864c909d65bc13a42a8c48dae1
+ 9eb32
 X-GAME-STATUS:scheduled
 X-HOME-ID:33
 X-SEASON:2026/2027
@@ -864,25 +865,26 @@ X-SOURCE-TIMEZONE:Europe/Warsaw
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:AMW Arka Gdynia – Zastal
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-DTSTAMP:20260930T053130Z
+DTSTART:20270206T163000Z
+DTEND:20270206T184500Z
+DTSTAMP:20261208T015826Z
 UID:plk-223608@zastal-calendar
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 19 ko
  lejka\nGospodarze: AMW Arka Gdynia\nGoście: Zastal Zielona Góra\nStatus:
-  Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 223608\nGodzi
- na do ustalenia (TBD). Data również może się zmienić.\nOficjalne źr
- ódło: https://plk.pl/mecz/223608/amw-arka-gdynia-vs-zastal-zielona-gora
-LAST-MODIFIED:20260930T053130Z
+  Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 223608\nCzas 
+ miejscowy: 2027-02-06 17:30 (Europe/Warsaw)\nPrzewidywany czas trwania: 2 
+ godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223608/amw-arka-gd
+ ynia-vs-zastal-zielona-gora
+LAST-MODIFIED:20261208T015826Z
 LOCATION:Polsat Plus Arena Gdynia\, Gdynia\, ul. Kazimierza Górskiego 8
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://plk.pl/mecz/223608/amw-arka-gdynia-vs-zastal-zielona-gora
 X-AWAY-ID:769
-X-CONTENT-HASH:b4533626f60ed0184d7867292dae74e32eaf80b4ac8782240175d9f92e9
- c1050
+X-CONTENT-HASH:06d4611bac9aa1649ac334d90cdc910037d89143cfe2f353de9598291aa
+ eb2fc
 X-GAME-STATUS:scheduled
 X-HOME-ID:121
 X-SEASON:2026/2027
@@ -893,26 +895,26 @@ X-SOURCE-TIMEZONE:Europe/Warsaw
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Zastal – Euvic GTK Gliwice
-DTSTART;VALUE=DATE:20270214
-DTEND;VALUE=DATE:20270215
-DTSTAMP:20261020T213613Z
+DTSTART:20270214T140000Z
+DTEND:20270214T161500Z
+DTSTAMP:20261208T015826Z
 UID:plk-223618@zastal-calendar
-SEQUENCE:3
+SEQUENCE:4
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 20 ko
  lejka\nGospodarze: Zastal Zielona Góra\nGoście: Euvic GTK Gliwice\nStatu
- s: Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 223618\nGod
- zina do ustalenia (TBD). Data również może się zmienić.\nOficjalne ź
- ródło: https://plk.pl/mecz/223618/zastal-zielona-gora-vs-euvic-gtk-gliwi
- ce
-LAST-MODIFIED:20261020T213613Z
+ s: Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 223618\nCza
+ s miejscowy: 2027-02-14 15:00 (Europe/Warsaw)\nPrzewidywany czas trwania: 
+ 2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223618/zastal-zi
+ elona-gora-vs-euvic-gtk-gliwice
+LAST-MODIFIED:20261208T015826Z
 LOCATION:Centrum Rekreacyjno-Sportowe\, Zielona Góra\, Sulechowska 41
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://plk.pl/mecz/223618/zastal-zielona-gora-vs-euvic-gtk-gliwice
 X-AWAY-ID:2310
-X-CONTENT-HASH:05014c17e7188a19188244579ca7d519cd664a4a5c5386ddd8f3eff47be
- 8c543
+X-CONTENT-HASH:2a86d146350f8dd24ffdbd155795be112f9b7d7c161b23fa0067507d1f1
+ ed9d7
 X-GAME-STATUS:scheduled
 X-HOME-ID:769
 X-SEASON:2026/2027

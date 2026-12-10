@@ -502,31 +502,31 @@ BEGIN:VEVENT
 SUMMARY:Zastal – FIATC Girona
 DTSTART:20261209T173000Z
 DTEND:20261209T194500Z
-DTSTAMP:20260929T125118Z
+DTSTAMP:20261210T025857Z
 UID:fiba-135717@zastal-calendar
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:FIBA Europe Cup,Koszykówka,Zastal
 DESCRIPTION:FIBA Europe Cup\nSezon: 2026/2027\nRegular Season · B\nGospod
- arze: Zastal Zielona Gora\nGoście: FIATC Girona\nStatus: Zaplanowany\nSta
- tus źródłowy: INIT\nID źródłowe: 135717\nCzas miejscowy: 2026-12-09 
- 18:30 (Europe/Warsaw)\nPrzewidywany czas trwania: 2 godz. 15 min.\nOficjal
- ne źródło: https://www.fiba.basketball/en/events/fiba-europe-cup-26-27/
- games/135717-ZIE-GIR
-LAST-MODIFIED:20260929T125118Z
+ arze: Zastal Zielona Gora\nGoście: FIATC Girona\nStatus: Zakończony\nSta
+ tus źródłowy: VALID\nID źródłowe: 135717\nCzas miejscowy: 2026-12-09
+  18:30 (Europe/Warsaw)\nPrzewidywany czas trwania: 2 godz. 15 min.\nOficja
+ lne źródło: https://www.fiba.basketball/en/events/fiba-europe-cup-26-27
+ /games/135717-ZIE-GIR
+LAST-MODIFIED:20261210T025857Z
 LOCATION:Centrum Rekreacyjno-Sportowe Zielona Gora\, Zielona Gora\, Poland
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.fiba.basketball/en/events/fiba-europe-cup-26-27/games/1357
  17-ZIE-GIR
 X-AWAY-ID:285107
-X-CONTENT-HASH:37c08d21a1c57e7a0673e807fa76fcfc097c0f4a8d7f0404fa2dafc58d6
- ecd4a
-X-GAME-STATUS:scheduled
+X-CONTENT-HASH:0a5910770c5813f70a6d0d311cdc0570251eb6cc0987ad68ca82aeaf5f6
+ 70d1e
+X-GAME-STATUS:finished
 X-HOME-ID:285088
 X-SEASON:2026/2027
 X-SOURCE:fiba
 X-SOURCE-ID:135717
-X-SOURCE-STATUS:INIT
+X-SOURCE-STATUS:VALID
 X-SOURCE-TIMEZONE:Europe/Warsaw
 END:VEVENT
 BEGIN:VEVENT

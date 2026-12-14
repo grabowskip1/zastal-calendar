@@ -12,25 +12,25 @@ BEGIN:VEVENT
 SUMMARY:Enea Łaciate Astoria Bydgoszcz – Zastal
 DTSTART:20261003T153000Z
 DTEND:20261003T174500Z
-DTSTAMP:20261003T211334Z
+DTSTAMP:20261214T140011Z
 UID:plk-223461@zastal-calendar
-SEQUENCE:3
+SEQUENCE:4
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 1 kol
- ejka\nGospodarze: Enea Łaciate Astoria Bydgoszcz\nGoście: Zastal Zielona
-  Góra\nStatus: Zakończony\nStatus źródłowy: finished\nID źródłowe:
-  223461\nCzas miejscowy: 2026-10-03 17:30 (Europe/Warsaw)\nPrzewidywany cz
- as trwania: 2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/2234
- 61/enea-laciate-astoria-bydgoszcz-vs-zastal-zielona-gora
-LAST-MODIFIED:20261003T211334Z
+ ejka\nGospodarze: Enea Łaciate Astoria Bydgoszcz\nGoście: ORLEN Zastal Z
+ ielona Góra\nStatus: Zakończony\nStatus źródłowy: finished\nID źród
+ łowe: 223461\nCzas miejscowy: 2026-10-03 17:30 (Europe/Warsaw)\nPrzewidyw
+ any czas trwania: 2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mec
+ z/223461/enea-laciate-astoria-bydgoszcz-vs-orlen-zastal-zielona-gora
+LAST-MODIFIED:20261214T140011Z
 LOCATION:Grupa Moderator Arena\, Bydgoszcz\, Toruńska 59
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-URL:https://plk.pl/mecz/223461/enea-laciate-astoria-bydgoszcz-vs-zastal-zi
- elona-gora
+URL:https://plk.pl/mecz/223461/enea-laciate-astoria-bydgoszcz-vs-orlen-zas
+ tal-zielona-gora
 X-AWAY-ID:769
-X-CONTENT-HASH:c59e11d62ef42000f3734c96c4d166c5423ae1e42212493cbfd49315752
- 309f5
+X-CONTENT-HASH:5ff9a67d92be3ea954c1c293691090a26266aba3e95c142606cdac27f05
+ 1947b
 X-GAME-STATUS:finished
 X-HOME-ID:4162
 X-SEASON:2026/2027
@@ -74,24 +74,24 @@ BEGIN:VEVENT
 SUMMARY:Zastal – Legia Warszawa
 DTSTART:20261009T160000Z
 DTEND:20261009T181500Z
-DTSTAMP:20261020T170200Z
+DTSTAMP:20261214T140011Z
 UID:plk-223469@zastal-calendar
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 2 kol
- ejka\nGospodarze: Zastal Zielona Góra\nGoście: Legia Warszawa\nStatus: Z
- akończony\nStatus źródłowy: finished\nID źródłowe: 223469\nCzas mie
- jscowy: 2026-10-09 18:00 (Europe/Warsaw)\nPrzewidywany czas trwania: 2 god
- z. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223469/zastal-zielona
- -gora-vs-legia-warszawa
-LAST-MODIFIED:20261020T170200Z
+ ejka\nGospodarze: ORLEN Zastal Zielona Góra\nGoście: Legia Warszawa\nSta
+ tus: Zakończony\nStatus źródłowy: finished\nID źródłowe: 223469\nCz
+ as miejscowy: 2026-10-09 18:00 (Europe/Warsaw)\nPrzewidywany czas trwania:
+  2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223469/orlen-za
+ stal-zielona-gora-vs-legia-warszawa
+LAST-MODIFIED:20261214T140011Z
 LOCATION:Centrum Rekreacyjno-Sportowe\, Zielona Góra\, Sulechowska 41
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-URL:https://plk.pl/mecz/223469/zastal-zielona-gora-vs-legia-warszawa
+URL:https://plk.pl/mecz/223469/orlen-zastal-zielona-gora-vs-legia-warszawa
 X-AWAY-ID:11
-X-CONTENT-HASH:99d6adbe1274c18570554696f93210dc491bdcabc8aabf95322741718aa
- 7d9a7
+X-CONTENT-HASH:aaddc593b7ebb0f01fe27cfeb172ce46e3e0cf52280eafe9b26fecfa9cc
+ d8ccc
 X-GAME-STATUS:finished
 X-HOME-ID:769
 X-SEASON:2026/2027
@@ -135,24 +135,25 @@ BEGIN:VEVENT
 SUMMARY:Euvic GTK Gliwice – Zastal
 DTSTART:20261017T130000Z
 DTEND:20261017T151500Z
-DTSTAMP:20261017T153309Z
+DTSTAMP:20261214T140011Z
 UID:plk-223477@zastal-calendar
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 3 kol
- ejka\nGospodarze: Euvic GTK Gliwice\nGoście: Zastal Zielona Góra\nStatus
- : Zakończony\nStatus źródłowy: finished\nID źródłowe: 223477\nCzas 
- miejscowy: 2026-10-17 15:00 (Europe/Warsaw)\nPrzewidywany czas trwania: 2 
- godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223477/euvic-gtk-g
- liwice-vs-zastal-zielona-gora
-LAST-MODIFIED:20261017T153309Z
+ ejka\nGospodarze: Euvic GTK Gliwice\nGoście: ORLEN Zastal Zielona Góra\n
+ Status: Zakończony\nStatus źródłowy: finished\nID źródłowe: 223477
+ \nCzas miejscowy: 2026-10-17 15:00 (Europe/Warsaw)\nPrzewidywany czas trwa
+ nia: 2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223477/euvi
+ c-gtk-gliwice-vs-orlen-zastal-zielona-gora
+LAST-MODIFIED:20261214T140011Z
 LOCATION:Prezero Arena Gliwice\, Gliwice\, Akademicka 50
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-URL:https://plk.pl/mecz/223477/euvic-gtk-gliwice-vs-zastal-zielona-gora
+URL:https://plk.pl/mecz/223477/euvic-gtk-gliwice-vs-orlen-zastal-zielona-g
+ ora
 X-AWAY-ID:769
-X-CONTENT-HASH:372ffeb483b3e7e9f90062338de474f34bac401782a2b39c179e485700a
- 3cb23
+X-CONTENT-HASH:86f88c7d033bd44ad128f0baa74e095c79b7b2c60753e9e4b9e9f2fcd0c
+ 641eb
 X-GAME-STATUS:finished
 X-HOME-ID:2310
 X-SEASON:2026/2027
@@ -196,24 +197,25 @@ BEGIN:VEVENT
 SUMMARY:Zastal – Anwil Włocławek
 DTSTART:20261024T153000Z
 DTEND:20261024T174500Z
-DTSTAMP:20261024T204803Z
+DTSTAMP:20261214T140011Z
 UID:plk-223485@zastal-calendar
-SEQUENCE:3
+SEQUENCE:4
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 4 kol
- ejka\nGospodarze: Zastal Zielona Góra\nGoście: Anwil Włocławek\nStatus
- : Zakończony\nStatus źródłowy: finished\nID źródłowe: 223485\nCzas 
- miejscowy: 2026-10-24 17:30 (Europe/Warsaw)\nPrzewidywany czas trwania: 2 
- godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223485/zastal-ziel
- ona-gora-vs-anwil-wloclawek
-LAST-MODIFIED:20261024T204803Z
+ ejka\nGospodarze: ORLEN Zastal Zielona Góra\nGoście: Anwil Włocławek\n
+ Status: Zakończony\nStatus źródłowy: finished\nID źródłowe: 223485
+ \nCzas miejscowy: 2026-10-24 17:30 (Europe/Warsaw)\nPrzewidywany czas trwa
+ nia: 2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223485/orle
+ n-zastal-zielona-gora-vs-anwil-wloclawek
+LAST-MODIFIED:20261214T140011Z
 LOCATION:Centrum Rekreacyjno-Sportowe\, Zielona Góra\, Sulechowska 41
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-URL:https://plk.pl/mecz/223485/zastal-zielona-gora-vs-anwil-wloclawek
+URL:https://plk.pl/mecz/223485/orlen-zastal-zielona-gora-vs-anwil-wloclawe
+ k
 X-AWAY-ID:33
-X-CONTENT-HASH:c8efd11c3ce7d33cfaf57ae0a8b8a91562b7dae075b868db47a17b24be1
- 257cb
+X-CONTENT-HASH:3a114ffdf59cbf5b7f1e72abd88a2e566833ea2b2a63f2a5f704f2b6356
+ b322b
 X-GAME-STATUS:finished
 X-HOME-ID:769
 X-SEASON:2026/2027
@@ -257,25 +259,26 @@ BEGIN:VEVENT
 SUMMARY:Arriva Lotto Twarde Pierniki Toruń – Zastal
 DTSTART:20261031T190000Z
 DTEND:20261031T211500Z
-DTSTAMP:20261031T213201Z
+DTSTAMP:20261214T140011Z
 UID:plk-223493@zastal-calendar
-SEQUENCE:6
+SEQUENCE:7
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 5 kol
- ejka\nGospodarze: Arriva Lotto Twarde Pierniki Toruń\nGoście: Zastal Zie
- lona Góra\nStatus: Zakończony\nStatus źródłowy: finished\nID źródł
- owe: 223493\nCzas miejscowy: 2026-10-31 20:00 (Europe/Warsaw)\nPrzewidywan
- y czas trwania: 2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/
- 223493/arriva-lotto-twarde-pierniki-torun-vs-zastal-zielona-gora
-LAST-MODIFIED:20261031T213201Z
+ ejka\nGospodarze: Arriva Lotto Twarde Pierniki Toruń\nGoście: ORLEN Zast
+ al Zielona Góra\nStatus: Zakończony\nStatus źródłowy: finished\nID ź
+ ródłowe: 223493\nCzas miejscowy: 2026-10-31 20:00 (Europe/Warsaw)\nPrzew
+ idywany czas trwania: 2 godz. 15 min.\nOficjalne źródło: https://plk.pl
+ /mecz/223493/arriva-lotto-twarde-pierniki-torun-vs-orlen-zastal-zielona-go
+ ra
+LAST-MODIFIED:20261214T140011Z
 LOCATION:Kujawsko-Pomorska Arena Toruń\, Toruń\, ul. Gen. J. Bema 73-89
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-URL:https://plk.pl/mecz/223493/arriva-lotto-twarde-pierniki-torun-vs-zasta
- l-zielona-gora
+URL:https://plk.pl/mecz/223493/arriva-lotto-twarde-pierniki-torun-vs-orlen
+ -zastal-zielona-gora
 X-AWAY-ID:769
-X-CONTENT-HASH:803384a75830ed6126b2a470f314bd732966d79f4c0929ad7da1fbe3521
- d3fd9
+X-CONTENT-HASH:3c990120e05d2ebb8c220792104d17e02f5b045c1957fcda1d12d353545
+ 7fca9
 X-GAME-STATUS:finished
 X-HOME-ID:101
 X-SEASON:2026/2027
@@ -319,25 +322,26 @@ BEGIN:VEVENT
 SUMMARY:Tasomix Rosiek Stal Ostrów Wielkopolski – Zastal
 DTSTART:20261108T163000Z
 DTEND:20261108T184500Z
-DTSTAMP:20261108T220237Z
+DTSTAMP:20261214T140011Z
 UID:plk-223501@zastal-calendar
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 6 kol
- ejka\nGospodarze: Tasomix Rosiek Stal Ostrów Wielkopolski\nGoście: Zasta
- l Zielona Góra\nStatus: Zakończony\nStatus źródłowy: finished\nID źr
- ódłowe: 223501\nCzas miejscowy: 2026-11-08 17:30 (Europe/Warsaw)\nPrzewi
- dywany czas trwania: 2 godz. 15 min.\nOficjalne źródło: https://plk.pl/
- mecz/223501/tasomix-rosiek-stal-ostrow-wielkopolski-vs-zastal-zielona-gora
-LAST-MODIFIED:20261108T220237Z
+ ejka\nGospodarze: Tasomix Rosiek Stal Ostrów Wielkopolski\nGoście: ORLEN
+  Zastal Zielona Góra\nStatus: Zakończony\nStatus źródłowy: finished\n
+ ID źródłowe: 223501\nCzas miejscowy: 2026-11-08 17:30 (Europe/Warsaw)\n
+ Przewidywany czas trwania: 2 godz. 15 min.\nOficjalne źródło: https://p
+ lk.pl/mecz/223501/tasomix-rosiek-stal-ostrow-wielkopolski-vs-orlen-zastal-
+ zielona-gora
+LAST-MODIFIED:20261214T140011Z
 LOCATION:3mk Arena Ostrów\, Ostrów Wielkopolski \, Andrzeja Kowalczyka 1
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://plk.pl/mecz/223501/tasomix-rosiek-stal-ostrow-wielkopolski-vs-
- zastal-zielona-gora
+ orlen-zastal-zielona-gora
 X-AWAY-ID:769
-X-CONTENT-HASH:7c8a089a654057d3fd61c90f37eea61d9cee4e27e9140169a3f96c2b14c
- cce52
+X-CONTENT-HASH:2fdb08b86272f9ce7dc2e8e4bb9038104e9fab21ca830f838431d001af2
+ 8b584
 X-GAME-STATUS:finished
 X-HOME-ID:11309
 X-SEASON:2026/2027
@@ -381,24 +385,25 @@ BEGIN:VEVENT
 SUMMARY:WKS Śląsk Wrocław – Zastal
 DTSTART:20261114T183000Z
 DTEND:20261114T204500Z
-DTSTAMP:20261114T222229Z
+DTSTAMP:20261214T140011Z
 UID:plk-223509@zastal-calendar
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 7 kol
- ejka\nGospodarze: WKS Śląsk Wrocław\nGoście: Zastal Zielona Góra\nSta
- tus: Zakończony\nStatus źródłowy: finished\nID źródłowe: 223509\nCz
- as miejscowy: 2026-11-14 19:30 (Europe/Warsaw)\nPrzewidywany czas trwania:
-  2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223509/wks-slas
- k-wroclaw-vs-zastal-zielona-gora
-LAST-MODIFIED:20261114T222229Z
+ ejka\nGospodarze: WKS Śląsk Wrocław\nGoście: ORLEN Zastal Zielona Gór
+ a\nStatus: Zakończony\nStatus źródłowy: finished\nID źródłowe: 2235
+ 09\nCzas miejscowy: 2026-11-14 19:30 (Europe/Warsaw)\nPrzewidywany czas tr
+ wania: 2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223509/wk
+ s-slask-wroclaw-vs-orlen-zastal-zielona-gora
+LAST-MODIFIED:20261214T140011Z
 LOCATION:Hala Orbita\, Wrocław\, Wejherowska 34
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-URL:https://plk.pl/mecz/223509/wks-slask-wroclaw-vs-zastal-zielona-gora
+URL:https://plk.pl/mecz/223509/wks-slask-wroclaw-vs-orlen-zastal-zielona-g
+ ora
 X-AWAY-ID:769
-X-CONTENT-HASH:0b6d4c6d577f6405bd14aac6e5d452ebfd6d6021d7ff9b60c432f406647
- f1661
+X-CONTENT-HASH:a42c9b155c1791a83609309812048e25e762006c392c58c557162e9c0c7
+ cfcc6
 X-GAME-STATUS:finished
 X-HOME-ID:110
 X-SEASON:2026/2027
@@ -442,24 +447,24 @@ BEGIN:VEVENT
 SUMMARY:Zastal – Dziki Warszawa
 DTSTART:20261122T113000Z
 DTEND:20261122T134500Z
-DTSTAMP:20261122T193719Z
+DTSTAMP:20261214T140011Z
 UID:plk-223517@zastal-calendar
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 8 kol
- ejka\nGospodarze: Zastal Zielona Góra\nGoście: Dziki Warszawa\nStatus: Z
- akończony\nStatus źródłowy: finished\nID źródłowe: 223517\nCzas mie
- jscowy: 2026-11-22 12:30 (Europe/Warsaw)\nPrzewidywany czas trwania: 2 god
- z. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223517/zastal-zielona
- -gora-vs-dziki-warszawa
-LAST-MODIFIED:20261122T193719Z
+ ejka\nGospodarze: ORLEN Zastal Zielona Góra\nGoście: Dziki Warszawa\nSta
+ tus: Zakończony\nStatus źródłowy: finished\nID źródłowe: 223517\nCz
+ as miejscowy: 2026-11-22 12:30 (Europe/Warsaw)\nPrzewidywany czas trwania:
+  2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223517/orlen-za
+ stal-zielona-gora-vs-dziki-warszawa
+LAST-MODIFIED:20261214T140011Z
 LOCATION:Centrum Rekreacyjno-Sportowe\, Zielona Góra\, Sulechowska 41
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-URL:https://plk.pl/mecz/223517/zastal-zielona-gora-vs-dziki-warszawa
+URL:https://plk.pl/mecz/223517/orlen-zastal-zielona-gora-vs-dziki-warszawa
 X-AWAY-ID:11257
-X-CONTENT-HASH:c04a6016173187b3d1504eba13a58661b22d8b37fdbddd718cc4b019daa
- 597de
+X-CONTENT-HASH:e8f76b3e64e5cb661120af51138516359fdabe2b9d521b53c4790d541ed
+ f2e06
 X-GAME-STATUS:finished
 X-HOME-ID:769
 X-SEASON:2026/2027
@@ -472,24 +477,25 @@ BEGIN:VEVENT
 SUMMARY:Energa Trefl Sopot – Zastal
 DTSTART:20261206T163000Z
 DTEND:20261206T184500Z
-DTSTAMP:20261206T202926Z
+DTSTAMP:20261214T140011Z
 UID:plk-223525@zastal-calendar
-SEQUENCE:5
+SEQUENCE:6
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 9 kol
- ejka\nGospodarze: Energa Trefl Sopot\nGoście: Zastal Zielona Góra\nStatu
- s: Zakończony\nStatus źródłowy: finished\nID źródłowe: 223525\nCzas
-  miejscowy: 2026-12-06 17:30 (Europe/Warsaw)\nPrzewidywany czas trwania: 2
-  godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223525/energa-tre
- fl-sopot-vs-zastal-zielona-gora
-LAST-MODIFIED:20261206T202926Z
+ ejka\nGospodarze: Energa Trefl Sopot\nGoście: ORLEN Zastal Zielona Góra
+ \nStatus: Zakończony\nStatus źródłowy: finished\nID źródłowe: 22352
+ 5\nCzas miejscowy: 2026-12-06 17:30 (Europe/Warsaw)\nPrzewidywany czas trw
+ ania: 2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223525/ene
+ rga-trefl-sopot-vs-orlen-zastal-zielona-gora
+LAST-MODIFIED:20261214T140011Z
 LOCATION:Ergo Arena\, Sopot\, ul. Plac Dwóch Miast 1
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-URL:https://plk.pl/mecz/223525/energa-trefl-sopot-vs-zastal-zielona-gora
+URL:https://plk.pl/mecz/223525/energa-trefl-sopot-vs-orlen-zastal-zielona-
+ gora
 X-AWAY-ID:769
-X-CONTENT-HASH:9679fd21287f16ca1583cec8146b400a4424976fac93397dbf21a9793df
- f39cf
+X-CONTENT-HASH:cf49a0302229849eaaf73412f552e224d9fa0954dde840a40e40d5fee40
+ 19667
 X-GAME-STATUS:finished
 X-HOME-ID:112
 X-SEASON:2026/2027
@@ -533,24 +539,25 @@ BEGIN:VEVENT
 SUMMARY:Zastal – AMW Arka Gdynia
 DTSTART:20261213T113000Z
 DTEND:20261213T134500Z
-DTSTAMP:20261213T213041Z
+DTSTAMP:20261214T140011Z
 UID:plk-223533@zastal-calendar
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 10 ko
- lejka\nGospodarze: Zastal Zielona Góra\nGoście: AMW Arka Gdynia\nStatus:
-  Zakończony\nStatus źródłowy: finished\nID źródłowe: 223533\nCzas m
- iejscowy: 2026-12-13 12:30 (Europe/Warsaw)\nPrzewidywany czas trwania: 2 g
- odz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223533/zastal-zielo
- na-gora-vs-amw-arka-gdynia
-LAST-MODIFIED:20261213T213041Z
+ lejka\nGospodarze: ORLEN Zastal Zielona Góra\nGoście: AMW Arka Gdynia\nS
+ tatus: Zakończony\nStatus źródłowy: finished\nID źródłowe: 223533\n
+ Czas miejscowy: 2026-12-13 12:30 (Europe/Warsaw)\nPrzewidywany czas trwani
+ a: 2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223533/orlen-
+ zastal-zielona-gora-vs-amw-arka-gdynia
+LAST-MODIFIED:20261214T140011Z
 LOCATION:Centrum Rekreacyjno-Sportowe\, Zielona Góra\, Sulechowska 41
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-URL:https://plk.pl/mecz/223533/zastal-zielona-gora-vs-amw-arka-gdynia
+URL:https://plk.pl/mecz/223533/orlen-zastal-zielona-gora-vs-amw-arka-gdyni
+ a
 X-AWAY-ID:121
-X-CONTENT-HASH:e0b1c816f2b696bb9abc14e994d2b7007b7e455c4c507c91203e3b5df43
- 6bbae
+X-CONTENT-HASH:b4f3586d5f6d0e3b4b96cc20871d7b5cd765f0423164232968cd6042a84
+ 0e75f
 X-GAME-STATUS:finished
 X-HOME-ID:769
 X-SEASON:2026/2027
@@ -594,24 +601,25 @@ BEGIN:VEVENT
 SUMMARY:PGE Start Lublin – Zastal
 DTSTART:20261218T191500Z
 DTEND:20261218T213000Z
-DTSTAMP:20261110T194239Z
+DTSTAMP:20261214T140011Z
 UID:plk-223541@zastal-calendar
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 11 ko
- lejka\nGospodarze: PGE Start Lublin\nGoście: Zastal Zielona Góra\nStatus
- : Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 223541\nCzas
-  miejscowy: 2026-12-18 20:15 (Europe/Warsaw)\nPrzewidywany czas trwania: 2
-  godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223541/pge-start-
- lublin-vs-zastal-zielona-gora
-LAST-MODIFIED:20261110T194239Z
+ lejka\nGospodarze: PGE Start Lublin\nGoście: ORLEN Zastal Zielona Góra\n
+ Status: Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 223541
+ \nCzas miejscowy: 2026-12-18 20:15 (Europe/Warsaw)\nPrzewidywany czas trwa
+ nia: 2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223541/pge-
+ start-lublin-vs-orlen-zastal-zielona-gora
+LAST-MODIFIED:20261214T140011Z
 LOCATION:Hala im. Zdzisława Niedzieli\, Lublin\, Al.Zygmuntowskie 4
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-URL:https://plk.pl/mecz/223541/pge-start-lublin-vs-zastal-zielona-gora
+URL:https://plk.pl/mecz/223541/pge-start-lublin-vs-orlen-zastal-zielona-go
+ ra
 X-AWAY-ID:769
-X-CONTENT-HASH:8f844c8a7805ab403dd19a1cedcf5f976426cb0244005d84433ed63ef04
- c9002
+X-CONTENT-HASH:ec3fe1d8bf6238ee5407344c732e1e26c1096f86bc4198640ed03be19b0
+ 6db37
 X-GAME-STATUS:scheduled
 X-HOME-ID:22
 X-SEASON:2026/2027
@@ -655,24 +663,24 @@ BEGIN:VEVENT
 SUMMARY:Zastal – King Szczecin
 DTSTART:20261226T113000Z
 DTEND:20261226T134500Z
-DTSTAMP:20261110T194239Z
+DTSTAMP:20261214T140011Z
 UID:plk-223549@zastal-calendar
-SEQUENCE:3
+SEQUENCE:4
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 12 ko
- lejka\nGospodarze: Zastal Zielona Góra\nGoście: King Szczecin\nStatus: Z
- aplanowany\nStatus źródłowy: scheduled\nID źródłowe: 223549\nCzas mi
- ejscowy: 2026-12-26 12:30 (Europe/Warsaw)\nPrzewidywany czas trwania: 2 go
- dz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223549/zastal-zielon
- a-gora-vs-king-szczecin
-LAST-MODIFIED:20261110T194239Z
+ lejka\nGospodarze: ORLEN Zastal Zielona Góra\nGoście: King Szczecin\nSta
+ tus: Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 223549\nC
+ zas miejscowy: 2026-12-26 12:30 (Europe/Warsaw)\nPrzewidywany czas trwania
+ : 2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223549/orlen-z
+ astal-zielona-gora-vs-king-szczecin
+LAST-MODIFIED:20261214T140011Z
 LOCATION:Centrum Rekreacyjno-Sportowe\, Zielona Góra\, Sulechowska 41
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-URL:https://plk.pl/mecz/223549/zastal-zielona-gora-vs-king-szczecin
+URL:https://plk.pl/mecz/223549/orlen-zastal-zielona-gora-vs-king-szczecin
 X-AWAY-ID:943
-X-CONTENT-HASH:883c158d13497b5d7cd4c68dff3aa78e4f6721335bd7f38c5d459061e0b
- 61cb0
+X-CONTENT-HASH:0540f55a2ab3ce0ac041db8c8ec60f4b073d0b32c4f3c4e362cc0ec99b9
+ a29e4
 X-GAME-STATUS:scheduled
 X-HOME-ID:769
 X-SEASON:2026/2027
@@ -685,26 +693,26 @@ BEGIN:VEVENT
 SUMMARY:Górnik Zamek Książ Wałbrzych – Zastal
 DTSTART:20261230T163000Z
 DTEND:20261230T184500Z
-DTSTAMP:20261110T194239Z
+DTSTAMP:20261214T140011Z
 UID:plk-223557@zastal-calendar
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 13 ko
- lejka\nGospodarze: Górnik Zamek Książ Wałbrzych\nGoście: Zastal Zielo
- na Góra\nStatus: Zaplanowany\nStatus źródłowy: scheduled\nID źródło
- we: 223557\nCzas miejscowy: 2026-12-30 17:30 (Europe/Warsaw)\nPrzewidywany
-  czas trwania: 2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/2
- 23557/gornik-zamek-ksiaz-walbrzych-vs-zastal-zielona-gora
-LAST-MODIFIED:20261110T194239Z
+ lejka\nGospodarze: Górnik Zamek Książ Wałbrzych\nGoście: ORLEN Zastal
+  Zielona Góra\nStatus: Zaplanowany\nStatus źródłowy: scheduled\nID źr
+ ódłowe: 223557\nCzas miejscowy: 2026-12-30 17:30 (Europe/Warsaw)\nPrzewi
+ dywany czas trwania: 2 godz. 15 min.\nOficjalne źródło: https://plk.pl/
+ mecz/223557/gornik-zamek-ksiaz-walbrzych-vs-orlen-zastal-zielona-gora
+LAST-MODIFIED:20261214T140011Z
 LOCATION:Hala Widowiskowo-Sportowa Aqua Zdrój\, Wałbrzych\, ul. Ratuszow
  a 6
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-URL:https://plk.pl/mecz/223557/gornik-zamek-ksiaz-walbrzych-vs-zastal-ziel
- ona-gora
+URL:https://plk.pl/mecz/223557/gornik-zamek-ksiaz-walbrzych-vs-orlen-zasta
+ l-zielona-gora
 X-AWAY-ID:769
-X-CONTENT-HASH:6f726d66b34756f5badaaccd730852fe8f28deb2f122e9382cd2daec996
- 823c7
+X-CONTENT-HASH:8fc2d6891ef4fc88bb3d6285b1be138d93dc698164a7d0482927e7896f9
+ 2a7f5
 X-GAME-STATUS:scheduled
 X-HOME-ID:11296
 X-SEASON:2026/2027
@@ -715,26 +723,27 @@ X-SOURCE-TIMEZONE:Europe/Warsaw
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Zastal – MKS Dąbrowa Górnicza
-DTSTART:20270102T184500Z
-DTEND:20270102T210000Z
-DTSTAMP:20261208T015826Z
+DTSTART:20270103T184500Z
+DTEND:20270103T210000Z
+DTSTAMP:20261214T140011Z
 UID:plk-223565@zastal-calendar
-SEQUENCE:3
+SEQUENCE:4
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 14 ko
- lejka\nGospodarze: Zastal Zielona Góra\nGoście: MKS Dąbrowa Górnicza\n
- Status: Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 223565
- \nCzas miejscowy: 2027-01-02 19:45 (Europe/Warsaw)\nPrzewidywany czas trwa
- nia: 2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223565/zast
- al-zielona-gora-vs-mks-dabrowa-gornicza
-LAST-MODIFIED:20261208T015826Z
+ lejka\nGospodarze: ORLEN Zastal Zielona Góra\nGoście: MKS Dąbrowa Górn
+ icza\nStatus: Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 
+ 223565\nCzas miejscowy: 2027-01-03 19:45 (Europe/Warsaw)\nPrzewidywany cza
+ s trwania: 2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/22356
+ 5/orlen-zastal-zielona-gora-vs-mks-dabrowa-gornicza
+LAST-MODIFIED:20261214T140011Z
 LOCATION:Centrum Rekreacyjno-Sportowe\, Zielona Góra\, Sulechowska 41
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-URL:https://plk.pl/mecz/223565/zastal-zielona-gora-vs-mks-dabrowa-gornicza
+URL:https://plk.pl/mecz/223565/orlen-zastal-zielona-gora-vs-mks-dabrowa-go
+ rnicza
 X-AWAY-ID:1490
-X-CONTENT-HASH:56123b52432139ca8f45ef517858b1107523b400311150e75747df634fc
- 15e10
+X-CONTENT-HASH:f2678a1b6e968082f9c814165ee8c92db6063b493548ad041e4d097b414
+ 343d3
 X-GAME-STATUS:scheduled
 X-HOME-ID:769
 X-SEASON:2026/2027
@@ -745,26 +754,27 @@ X-SOURCE-TIMEZONE:Europe/Warsaw
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Energa Czarni Słupsk – Zastal
-DTSTART:20270110T140000Z
-DTEND:20270110T161500Z
-DTSTAMP:20261208T015826Z
+DTSTART:20270110T163000Z
+DTEND:20270110T184500Z
+DTSTAMP:20261214T140011Z
 UID:plk-223573@zastal-calendar
-SEQUENCE:3
+SEQUENCE:4
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 15 ko
- lejka\nGospodarze: Energa Czarni Słupsk\nGoście: Zastal Zielona Góra\nS
- tatus: Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 223573
- \nCzas miejscowy: 2027-01-10 15:00 (Europe/Warsaw)\nPrzewidywany czas trwa
- nia: 2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223573/ener
- ga-czarni-slupsk-vs-zastal-zielona-gora
-LAST-MODIFIED:20261208T015826Z
+ lejka\nGospodarze: Energa Czarni Słupsk\nGoście: ORLEN Zastal Zielona G
+ óra\nStatus: Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 
+ 223573\nCzas miejscowy: 2027-01-10 17:30 (Europe/Warsaw)\nPrzewidywany cza
+ s trwania: 2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/22357
+ 3/energa-czarni-slupsk-vs-orlen-zastal-zielona-gora
+LAST-MODIFIED:20261214T140011Z
 LOCATION:Hala Gryfia\, Słupsk\, Szczecińska 99
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-URL:https://plk.pl/mecz/223573/energa-czarni-slupsk-vs-zastal-zielona-gora
+URL:https://plk.pl/mecz/223573/energa-czarni-slupsk-vs-orlen-zastal-zielon
+ a-gora
 X-AWAY-ID:769
-X-CONTENT-HASH:b46d4271d6a9c1f22ed0237a8623ccac50bf574bda3c87ba22923f46740
- 9eeed
+X-CONTENT-HASH:e403bbd0f0c684689956152ef43863ad27f19bb6ee312df16702726e8ce
+ 9df5a
 X-GAME-STATUS:scheduled
 X-HOME-ID:8607
 X-SEASON:2026/2027
@@ -777,24 +787,25 @@ BEGIN:VEVENT
 SUMMARY:Zastal – WKS Śląsk Wrocław
 DTSTART:20270117T113000Z
 DTEND:20270117T134500Z
-DTSTAMP:20261208T015826Z
+DTSTAMP:20261214T140011Z
 UID:plk-223584@zastal-calendar
-SEQUENCE:3
+SEQUENCE:4
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 16 ko
- lejka\nGospodarze: Zastal Zielona Góra\nGoście: WKS Śląsk Wrocław\nSt
- atus: Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 223584\n
- Czas miejscowy: 2027-01-17 12:30 (Europe/Warsaw)\nPrzewidywany czas trwani
- a: 2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223584/zastal
- -zielona-gora-vs-wks-slask-wroclaw
-LAST-MODIFIED:20261208T015826Z
+ lejka\nGospodarze: ORLEN Zastal Zielona Góra\nGoście: WKS Śląsk Wrocł
+ aw\nStatus: Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 22
+ 3584\nCzas miejscowy: 2027-01-17 12:30 (Europe/Warsaw)\nPrzewidywany czas 
+ trwania: 2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223584/
+ orlen-zastal-zielona-gora-vs-wks-slask-wroclaw
+LAST-MODIFIED:20261214T140011Z
 LOCATION:Centrum Rekreacyjno-Sportowe\, Zielona Góra\, Sulechowska 41
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-URL:https://plk.pl/mecz/223584/zastal-zielona-gora-vs-wks-slask-wroclaw
+URL:https://plk.pl/mecz/223584/orlen-zastal-zielona-gora-vs-wks-slask-wroc
+ law
 X-AWAY-ID:110
-X-CONTENT-HASH:3891a6c56a0467c995e6c3b40a0d8433031ac160a5e1f7360cc13c201a9
- ca1f1
+X-CONTENT-HASH:230efbe56403024546967a47a4aad8706aa1df56fd457abaf09c4774649
+ 4ab35
 X-GAME-STATUS:scheduled
 X-HOME-ID:769
 X-SEASON:2026/2027
@@ -807,24 +818,25 @@ BEGIN:VEVENT
 SUMMARY:Zastal – Energa Czarni Słupsk
 DTSTART:20270125T180000Z
 DTEND:20270125T201500Z
-DTSTAMP:20261208T015826Z
+DTSTAMP:20261214T140011Z
 UID:plk-223593@zastal-calendar
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 17 ko
- lejka\nGospodarze: Zastal Zielona Góra\nGoście: Energa Czarni Słupsk\nS
- tatus: Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 223593
- \nCzas miejscowy: 2027-01-25 19:00 (Europe/Warsaw)\nPrzewidywany czas trwa
- nia: 2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223593/zast
- al-zielona-gora-vs-energa-czarni-slupsk
-LAST-MODIFIED:20261208T015826Z
+ lejka\nGospodarze: ORLEN Zastal Zielona Góra\nGoście: Energa Czarni Słu
+ psk\nStatus: Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 2
+ 23593\nCzas miejscowy: 2027-01-25 19:00 (Europe/Warsaw)\nPrzewidywany czas
+  trwania: 2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223593
+ /orlen-zastal-zielona-gora-vs-energa-czarni-slupsk
+LAST-MODIFIED:20261214T140011Z
 LOCATION:Centrum Rekreacyjno-Sportowe\, Zielona Góra\, Sulechowska 41
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-URL:https://plk.pl/mecz/223593/zastal-zielona-gora-vs-energa-czarni-slupsk
+URL:https://plk.pl/mecz/223593/orlen-zastal-zielona-gora-vs-energa-czarni-
+ slupsk
 X-AWAY-ID:8607
-X-CONTENT-HASH:382199996592ec4d84c14f2f4b68d47756a5db34e81a5df141eb2ddf27c
- db538
+X-CONTENT-HASH:df8cfd69d53d1dc961475a94af48d66086201fb8d8e700c3ef4d5d93fd8
+ d5f38
 X-GAME-STATUS:scheduled
 X-HOME-ID:769
 X-SEASON:2026/2027
@@ -837,24 +849,25 @@ BEGIN:VEVENT
 SUMMARY:Anwil Włocławek – Zastal
 DTSTART:20270130T163000Z
 DTEND:20270130T184500Z
-DTSTAMP:20261208T015826Z
+DTSTAMP:20261214T140011Z
 UID:plk-223601@zastal-calendar
-SEQUENCE:3
+SEQUENCE:4
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 18 ko
- lejka\nGospodarze: Anwil Włocławek\nGoście: Zastal Zielona Góra\nStatu
- s: Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 223601\nCza
- s miejscowy: 2027-01-30 17:30 (Europe/Warsaw)\nPrzewidywany czas trwania: 
- 2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223601/anwil-wlo
- clawek-vs-zastal-zielona-gora
-LAST-MODIFIED:20261208T015826Z
+ lejka\nGospodarze: Anwil Włocławek\nGoście: ORLEN Zastal Zielona Góra
+ \nStatus: Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 2236
+ 01\nCzas miejscowy: 2027-01-30 17:30 (Europe/Warsaw)\nPrzewidywany czas tr
+ wania: 2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223601/an
+ wil-wloclawek-vs-orlen-zastal-zielona-gora
+LAST-MODIFIED:20261214T140011Z
 LOCATION:Hala Mistrzów\, Włocławek\, Chopina 8
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-URL:https://plk.pl/mecz/223601/anwil-wloclawek-vs-zastal-zielona-gora
+URL:https://plk.pl/mecz/223601/anwil-wloclawek-vs-orlen-zastal-zielona-gor
+ a
 X-AWAY-ID:769
-X-CONTENT-HASH:e6fbfc6bc66fa9ee424e1c766fbf0e1aa864c909d65bc13a42a8c48dae1
- 9eb32
+X-CONTENT-HASH:bfcb8163a9a0f78f41b013dda2425e4df9f379c4e30d958aa511a5328cd
+ 28fd4
 X-GAME-STATUS:scheduled
 X-HOME-ID:33
 X-SEASON:2026/2027
@@ -867,24 +880,25 @@ BEGIN:VEVENT
 SUMMARY:AMW Arka Gdynia – Zastal
 DTSTART:20270206T163000Z
 DTEND:20270206T184500Z
-DTSTAMP:20261208T015826Z
+DTSTAMP:20261214T140011Z
 UID:plk-223608@zastal-calendar
-SEQUENCE:3
+SEQUENCE:4
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 19 ko
- lejka\nGospodarze: AMW Arka Gdynia\nGoście: Zastal Zielona Góra\nStatus:
-  Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 223608\nCzas 
- miejscowy: 2027-02-06 17:30 (Europe/Warsaw)\nPrzewidywany czas trwania: 2 
- godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223608/amw-arka-gd
- ynia-vs-zastal-zielona-gora
-LAST-MODIFIED:20261208T015826Z
+ lejka\nGospodarze: AMW Arka Gdynia\nGoście: ORLEN Zastal Zielona Góra\nS
+ tatus: Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 223608
+ \nCzas miejscowy: 2027-02-06 17:30 (Europe/Warsaw)\nPrzewidywany czas trwa
+ nia: 2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223608/amw-
+ arka-gdynia-vs-orlen-zastal-zielona-gora
+LAST-MODIFIED:20261214T140011Z
 LOCATION:Polsat Plus Arena Gdynia\, Gdynia\, ul. Kazimierza Górskiego 8
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-URL:https://plk.pl/mecz/223608/amw-arka-gdynia-vs-zastal-zielona-gora
+URL:https://plk.pl/mecz/223608/amw-arka-gdynia-vs-orlen-zastal-zielona-gor
+ a
 X-AWAY-ID:769
-X-CONTENT-HASH:06d4611bac9aa1649ac334d90cdc910037d89143cfe2f353de9598291aa
- eb2fc
+X-CONTENT-HASH:447eb45a67ee78d6ef929a9a7f0e8e7b13e5c295ab97e02ec7aff0c38f8
+ cef66
 X-GAME-STATUS:scheduled
 X-HOME-ID:121
 X-SEASON:2026/2027
@@ -897,24 +911,25 @@ BEGIN:VEVENT
 SUMMARY:Zastal – Euvic GTK Gliwice
 DTSTART:20270214T140000Z
 DTEND:20270214T161500Z
-DTSTAMP:20261208T015826Z
+DTSTAMP:20261214T140011Z
 UID:plk-223618@zastal-calendar
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 20 ko
- lejka\nGospodarze: Zastal Zielona Góra\nGoście: Euvic GTK Gliwice\nStatu
- s: Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 223618\nCza
- s miejscowy: 2027-02-14 15:00 (Europe/Warsaw)\nPrzewidywany czas trwania: 
- 2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223618/zastal-zi
- elona-gora-vs-euvic-gtk-gliwice
-LAST-MODIFIED:20261208T015826Z
+ lejka\nGospodarze: ORLEN Zastal Zielona Góra\nGoście: Euvic GTK Gliwice
+ \nStatus: Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 2236
+ 18\nCzas miejscowy: 2027-02-14 15:00 (Europe/Warsaw)\nPrzewidywany czas tr
+ wania: 2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223618/or
+ len-zastal-zielona-gora-vs-euvic-gtk-gliwice
+LAST-MODIFIED:20261214T140011Z
 LOCATION:Centrum Rekreacyjno-Sportowe\, Zielona Góra\, Sulechowska 41
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-URL:https://plk.pl/mecz/223618/zastal-zielona-gora-vs-euvic-gtk-gliwice
+URL:https://plk.pl/mecz/223618/orlen-zastal-zielona-gora-vs-euvic-gtk-gliw
+ ice
 X-AWAY-ID:2310
-X-CONTENT-HASH:2a86d146350f8dd24ffdbd155795be112f9b7d7c161b23fa0067507d1f1
- ed9d7
+X-CONTENT-HASH:fd5126bce9ae396b4aa9f7c51b3a61fde0d4fb33ea8aff6d99af26ccce2
+ ae6e7
 X-GAME-STATUS:scheduled
 X-HOME-ID:769
 X-SEASON:2026/2027
@@ -927,25 +942,25 @@ BEGIN:VEVENT
 SUMMARY:Zastal – Górnik Zamek Książ Wałbrzych
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
-DTSTAMP:20261020T213613Z
+DTSTAMP:20261214T140011Z
 UID:plk-223623@zastal-calendar
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 21 ko
- lejka\nGospodarze: Zastal Zielona Góra\nGoście: Górnik Zamek Książ Wa
- łbrzych\nStatus: Zaplanowany\nStatus źródłowy: scheduled\nID źródło
- we: 223623\nGodzina do ustalenia (TBD). Data również może się zmienić
- .\nOficjalne źródło: https://plk.pl/mecz/223623/zastal-zielona-gora-vs-
- gornik-zamek-ksiaz-walbrzych
-LAST-MODIFIED:20261020T213613Z
+ lejka\nGospodarze: ORLEN Zastal Zielona Góra\nGoście: Górnik Zamek Ksi
+ ąż Wałbrzych\nStatus: Zaplanowany\nStatus źródłowy: scheduled\nID ź
+ ródłowe: 223623\nGodzina do ustalenia (TBD). Data również może się z
+ mienić.\nOficjalne źródło: https://plk.pl/mecz/223623/orlen-zastal-zie
+ lona-gora-vs-gornik-zamek-ksiaz-walbrzych
+LAST-MODIFIED:20261214T140011Z
 LOCATION:Centrum Rekreacyjno-Sportowe\, Zielona Góra\, Sulechowska 41
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-URL:https://plk.pl/mecz/223623/zastal-zielona-gora-vs-gornik-zamek-ksiaz-w
- albrzych
+URL:https://plk.pl/mecz/223623/orlen-zastal-zielona-gora-vs-gornik-zamek-k
+ siaz-walbrzych
 X-AWAY-ID:11296
-X-CONTENT-HASH:a8ea5e54e23a57b5a228d4f9c9dd37399ebd6219a0cbbb5234ff62ad30f
- 96e32
+X-CONTENT-HASH:8ca7ce69cbfd48eebe3c33d33aca2b9f4780ed1dc1fcadbe41024438c10
+ e272c
 X-GAME-STATUS:scheduled
 X-HOME-ID:769
 X-SEASON:2026/2027
@@ -958,24 +973,25 @@ BEGIN:VEVENT
 SUMMARY:MKS Dąbrowa Górnicza – Zastal
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
-DTSTAMP:20260929T221418Z
+DTSTAMP:20261214T140011Z
 UID:plk-223635@zastal-calendar
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 22 ko
- lejka\nGospodarze: MKS Dąbrowa Górnicza\nGoście: Zastal Zielona Góra\n
- Status: Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 223635
- \nGodzina do ustalenia (TBD). Data również może się zmienić.\nOficjal
- ne źródło: https://plk.pl/mecz/223635/mks-dabrowa-gornicza-vs-zastal-zi
- elona-gora
-LAST-MODIFIED:20260929T221418Z
+ lejka\nGospodarze: MKS Dąbrowa Górnicza\nGoście: ORLEN Zastal Zielona G
+ óra\nStatus: Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 
+ 223635\nGodzina do ustalenia (TBD). Data również może się zmienić.\nO
+ ficjalne źródło: https://plk.pl/mecz/223635/mks-dabrowa-gornicza-vs-orl
+ en-zastal-zielona-gora
+LAST-MODIFIED:20261214T140011Z
 LOCATION:HWS Centrum im.Z.Cybulskiego\, Dąbrowa Górnicza\, Al. Róż 3
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-URL:https://plk.pl/mecz/223635/mks-dabrowa-gornicza-vs-zastal-zielona-gora
+URL:https://plk.pl/mecz/223635/mks-dabrowa-gornicza-vs-orlen-zastal-zielon
+ a-gora
 X-AWAY-ID:769
-X-CONTENT-HASH:32700374dc97a693ced2ae818a35b55bee977ed3694743520bd3ca00df5
- e4134
+X-CONTENT-HASH:6d6540a0757dc42f8ea0272120b031947b81f3a7c9a4f51c3a50ec9a916
+ 3db69
 X-GAME-STATUS:scheduled
 X-HOME-ID:1490
 X-SEASON:2026/2027
@@ -988,24 +1004,25 @@ BEGIN:VEVENT
 SUMMARY:Zastal – Energa Trefl Sopot
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270323
-DTSTAMP:20261020T170200Z
+DTSTAMP:20261214T140011Z
 UID:plk-223638@zastal-calendar
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 23 ko
- lejka\nGospodarze: Zastal Zielona Góra\nGoście: Energa Trefl Sopot\nStat
- us: Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 223638\nGo
- dzina do ustalenia (TBD). Data również może się zmienić.\nOficjalne 
- źródło: https://plk.pl/mecz/223638/zastal-zielona-gora-vs-energa-trefl-
- sopot
-LAST-MODIFIED:20261020T170200Z
+ lejka\nGospodarze: ORLEN Zastal Zielona Góra\nGoście: Energa Trefl Sopot
+ \nStatus: Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 2236
+ 38\nGodzina do ustalenia (TBD). Data również może się zmienić.\nOficj
+ alne źródło: https://plk.pl/mecz/223638/orlen-zastal-zielona-gora-vs-en
+ erga-trefl-sopot
+LAST-MODIFIED:20261214T140011Z
 LOCATION:Centrum Rekreacyjno-Sportowe\, Zielona Góra\, Sulechowska 41
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-URL:https://plk.pl/mecz/223638/zastal-zielona-gora-vs-energa-trefl-sopot
+URL:https://plk.pl/mecz/223638/orlen-zastal-zielona-gora-vs-energa-trefl-s
+ opot
 X-AWAY-ID:112
-X-CONTENT-HASH:c62fca6142739a4e57de2592e50aa70eb02a7aec1c79abab429b236e490
- 4ae2d
+X-CONTENT-HASH:9c18b939228c1d830cbfdf0f4fdfe4e2aa349836318cde3f9a3bcfdb060
+ 3c9d0
 X-GAME-STATUS:scheduled
 X-HOME-ID:769
 X-SEASON:2026/2027
@@ -1018,25 +1035,25 @@ BEGIN:VEVENT
 SUMMARY:Zastal – Tasomix Rosiek Stal Ostrów Wielkopolski
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270327
-DTSTAMP:20261020T213613Z
+DTSTAMP:20261214T140011Z
 UID:plk-223652@zastal-calendar
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 24 ko
- lejka\nGospodarze: Zastal Zielona Góra\nGoście: Tasomix Rosiek Stal Ostr
- ów Wielkopolski\nStatus: Zaplanowany\nStatus źródłowy: scheduled\nID 
- źródłowe: 223652\nGodzina do ustalenia (TBD). Data również może się
-  zmienić.\nOficjalne źródło: https://plk.pl/mecz/223652/zastal-zielona
- -gora-vs-tasomix-rosiek-stal-ostrow-wielkopolski
-LAST-MODIFIED:20261020T213613Z
+ lejka\nGospodarze: ORLEN Zastal Zielona Góra\nGoście: Tasomix Rosiek Sta
+ l Ostrów Wielkopolski\nStatus: Zaplanowany\nStatus źródłowy: scheduled
+ \nID źródłowe: 223652\nGodzina do ustalenia (TBD). Data również może
+  się zmienić.\nOficjalne źródło: https://plk.pl/mecz/223652/orlen-zas
+ tal-zielona-gora-vs-tasomix-rosiek-stal-ostrow-wielkopolski
+LAST-MODIFIED:20261214T140011Z
 LOCATION:Centrum Rekreacyjno-Sportowe\, Zielona Góra\, Sulechowska 41
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-URL:https://plk.pl/mecz/223652/zastal-zielona-gora-vs-tasomix-rosiek-stal-
- ostrow-wielkopolski
+URL:https://plk.pl/mecz/223652/orlen-zastal-zielona-gora-vs-tasomix-rosiek
+ -stal-ostrow-wielkopolski
 X-AWAY-ID:11309
-X-CONTENT-HASH:6e2010515e350bc782e9904b3ff489eacc6f0832469aded163a558e0c6c
- c5946
+X-CONTENT-HASH:17729e1df6495e45028eb173d842e4f020b1d28c9e5dcbe35025f95aee5
+ c4b54
 X-GAME-STATUS:scheduled
 X-HOME-ID:769
 X-SEASON:2026/2027
@@ -1049,25 +1066,25 @@ BEGIN:VEVENT
 SUMMARY:Zastal – Enea Łaciate Astoria Bydgoszcz
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270406
-DTSTAMP:20261020T170200Z
+DTSTAMP:20261214T140011Z
 UID:plk-223653@zastal-calendar
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 25 ko
- lejka\nGospodarze: Zastal Zielona Góra\nGoście: Enea Łaciate Astoria By
- dgoszcz\nStatus: Zaplanowany\nStatus źródłowy: scheduled\nID źródłow
- e: 223653\nGodzina do ustalenia (TBD). Data również może się zmienić.
- \nOficjalne źródło: https://plk.pl/mecz/223653/zastal-zielona-gora-vs-e
- nea-laciate-astoria-bydgoszcz
-LAST-MODIFIED:20261020T170200Z
+ lejka\nGospodarze: ORLEN Zastal Zielona Góra\nGoście: Enea Łaciate Asto
+ ria Bydgoszcz\nStatus: Zaplanowany\nStatus źródłowy: scheduled\nID źr
+ ódłowe: 223653\nGodzina do ustalenia (TBD). Data również może się zm
+ ienić.\nOficjalne źródło: https://plk.pl/mecz/223653/orlen-zastal-ziel
+ ona-gora-vs-enea-laciate-astoria-bydgoszcz
+LAST-MODIFIED:20261214T140011Z
 LOCATION:Centrum Rekreacyjno-Sportowe\, Zielona Góra\, Sulechowska 41
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-URL:https://plk.pl/mecz/223653/zastal-zielona-gora-vs-enea-laciate-astoria
- -bydgoszcz
+URL:https://plk.pl/mecz/223653/orlen-zastal-zielona-gora-vs-enea-laciate-a
+ storia-bydgoszcz
 X-AWAY-ID:4162
-X-CONTENT-HASH:d6a7caf274e862307eb6140eb3ce78c0c4cbc3766c5d1dbdef66d3f6661
- 4ae40
+X-CONTENT-HASH:271a9b0ab5e2149380b2fa005363f7d8b509a77833f030ef39811e41981
+ bb6c1
 X-GAME-STATUS:scheduled
 X-HOME-ID:769
 X-SEASON:2026/2027
@@ -1080,23 +1097,24 @@ BEGIN:VEVENT
 SUMMARY:Legia Warszawa – Zastal
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
-DTSTAMP:20261016T043050Z
+DTSTAMP:20261214T140011Z
 UID:plk-223668@zastal-calendar
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 26 ko
- lejka\nGospodarze: Legia Warszawa\nGoście: Zastal Zielona Góra\nStatus: 
- Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 223668\nGodzin
- a do ustalenia (TBD). Data również może się zmienić.\nOficjalne źró
- dło: https://plk.pl/mecz/223668/legia-warszawa-vs-zastal-zielona-gora
-LAST-MODIFIED:20261016T043050Z
+ lejka\nGospodarze: Legia Warszawa\nGoście: ORLEN Zastal Zielona Góra\nSt
+ atus: Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 223668\n
+ Godzina do ustalenia (TBD). Data również może się zmienić.\nOficjalne
+  źródło: https://plk.pl/mecz/223668/legia-warszawa-vs-orlen-zastal-ziel
+ ona-gora
+LAST-MODIFIED:20261214T140011Z
 LOCATION:OSiR Warszawa Bemowo\, Warszawa\, ul. Obrońców Tobruku 40
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-URL:https://plk.pl/mecz/223668/legia-warszawa-vs-zastal-zielona-gora
+URL:https://plk.pl/mecz/223668/legia-warszawa-vs-orlen-zastal-zielona-gora
 X-AWAY-ID:769
-X-CONTENT-HASH:0361053ef4efa454d6312006338972ad3a1f150f4675787d0389af7a85a
- cbdf5
+X-CONTENT-HASH:28d8a7dcfaa0ad99058bf7692704f66650512ed4eb8d1bfb8115b565cf6
+ 591bf
 X-GAME-STATUS:scheduled
 X-HOME-ID:11
 X-SEASON:2026/2027
@@ -1109,23 +1127,24 @@ BEGIN:VEVENT
 SUMMARY:Dziki Warszawa – Zastal
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
-DTSTAMP:20260923T212940Z
+DTSTAMP:20261214T140011Z
 UID:plk-223670@zastal-calendar
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 27 ko
- lejka\nGospodarze: Dziki Warszawa\nGoście: Zastal Zielona Góra\nStatus: 
- Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 223670\nGodzin
- a do ustalenia (TBD). Data również może się zmienić.\nOficjalne źró
- dło: https://plk.pl/mecz/223670/dziki-warszawa-vs-zastal-zielona-gora
-LAST-MODIFIED:20260923T212940Z
+ lejka\nGospodarze: Dziki Warszawa\nGoście: ORLEN Zastal Zielona Góra\nSt
+ atus: Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 223670\n
+ Godzina do ustalenia (TBD). Data również może się zmienić.\nOficjalne
+  źródło: https://plk.pl/mecz/223670/dziki-warszawa-vs-orlen-zastal-ziel
+ ona-gora
+LAST-MODIFIED:20261214T140011Z
 LOCATION:Hala Koło\, Warszawa\, ul. Obozowa 60
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-URL:https://plk.pl/mecz/223670/dziki-warszawa-vs-zastal-zielona-gora
+URL:https://plk.pl/mecz/223670/dziki-warszawa-vs-orlen-zastal-zielona-gora
 X-AWAY-ID:769
-X-CONTENT-HASH:186ebb93beaa226349e3800849d70748376e45c53a20801b97ea07d6a31
- e25a3
+X-CONTENT-HASH:8b2b9b3bb67ffd9a83e0e4573327c87eed4ddc75372b6978aa72c5f5bdf
+ dfcbf
 X-GAME-STATUS:scheduled
 X-HOME-ID:11257
 X-SEASON:2026/2027
@@ -1138,23 +1157,25 @@ BEGIN:VEVENT
 SUMMARY:Zastal – PGE Start Lublin
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270424
-DTSTAMP:20261020T213613Z
+DTSTAMP:20261214T140011Z
 UID:plk-223683@zastal-calendar
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 28 ko
- lejka\nGospodarze: Zastal Zielona Góra\nGoście: PGE Start Lublin\nStatus
- : Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 223683\nGodz
- ina do ustalenia (TBD). Data również może się zmienić.\nOficjalne źr
- ódło: https://plk.pl/mecz/223683/zastal-zielona-gora-vs-pge-start-lublin
-LAST-MODIFIED:20261020T213613Z
+ lejka\nGospodarze: ORLEN Zastal Zielona Góra\nGoście: PGE Start Lublin\n
+ Status: Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 223683
+ \nGodzina do ustalenia (TBD). Data również może się zmienić.\nOficjal
+ ne źródło: https://plk.pl/mecz/223683/orlen-zastal-zielona-gora-vs-pge-
+ start-lublin
+LAST-MODIFIED:20261214T140011Z
 LOCATION:Centrum Rekreacyjno-Sportowe\, Zielona Góra\, Sulechowska 41
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-URL:https://plk.pl/mecz/223683/zastal-zielona-gora-vs-pge-start-lublin
+URL:https://plk.pl/mecz/223683/orlen-zastal-zielona-gora-vs-pge-start-lubl
+ in
 X-AWAY-ID:22
-X-CONTENT-HASH:973dfbb9b746c4fe16718167cbbecc29694af2b9680657983557f984918
- aa33e
+X-CONTENT-HASH:5606e0fc0455ac3ce77f892c03ba0f8479430de0c1825441f44c33bbe15
+ 62651
 X-GAME-STATUS:scheduled
 X-HOME-ID:769
 X-SEASON:2026/2027
@@ -1167,25 +1188,25 @@ BEGIN:VEVENT
 SUMMARY:Zastal – Arriva Lotto Twarde Pierniki Toruń
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
-DTSTAMP:20261020T213613Z
+DTSTAMP:20261214T140011Z
 UID:plk-223687@zastal-calendar
-SEQUENCE:2
+SEQUENCE:3
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 29 ko
- lejka\nGospodarze: Zastal Zielona Góra\nGoście: Arriva Lotto Twarde Pier
- niki Toruń\nStatus: Zaplanowany\nStatus źródłowy: scheduled\nID źród
- łowe: 223687\nGodzina do ustalenia (TBD). Data również może się zmien
- ić.\nOficjalne źródło: https://plk.pl/mecz/223687/zastal-zielona-gora-
- vs-arriva-lotto-twarde-pierniki-torun
-LAST-MODIFIED:20261020T213613Z
+ lejka\nGospodarze: ORLEN Zastal Zielona Góra\nGoście: Arriva Lotto Tward
+ e Pierniki Toruń\nStatus: Zaplanowany\nStatus źródłowy: scheduled\nID 
+ źródłowe: 223687\nGodzina do ustalenia (TBD). Data również może się
+  zmienić.\nOficjalne źródło: https://plk.pl/mecz/223687/orlen-zastal-z
+ ielona-gora-vs-arriva-lotto-twarde-pierniki-torun
+LAST-MODIFIED:20261214T140011Z
 LOCATION:Centrum Rekreacyjno-Sportowe\, Zielona Góra\, Sulechowska 41
 STATUS:TENTATIVE
 TRANSP:TRANSPARENT
-URL:https://plk.pl/mecz/223687/zastal-zielona-gora-vs-arriva-lotto-twarde-
- pierniki-torun
+URL:https://plk.pl/mecz/223687/orlen-zastal-zielona-gora-vs-arriva-lotto-t
+ warde-pierniki-torun
 X-AWAY-ID:101
-X-CONTENT-HASH:75b2d34aadb3995ccd956c003808616aef87d90cec1bfbf27d25a414805
- 4ddf0
+X-CONTENT-HASH:18d1fc31b62c20eaf0bae4a8e02ed84b26d4a0694361972cc475af3c2e6
+ 83194
 X-GAME-STATUS:scheduled
 X-HOME-ID:769
 X-SEASON:2026/2027
@@ -1198,24 +1219,24 @@ BEGIN:VEVENT
 SUMMARY:King Szczecin – Zastal
 DTSTART:20270506T170000Z
 DTEND:20270506T191500Z
-DTSTAMP:20261205T202819Z
+DTSTAMP:20261214T140011Z
 UID:plk-223698@zastal-calendar
-SEQUENCE:3
+SEQUENCE:4
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 30 ko
- lejka\nGospodarze: King Szczecin\nGoście: Zastal Zielona Góra\nStatus: Z
- aplanowany\nStatus źródłowy: scheduled\nID źródłowe: 223698\nCzas mi
- ejscowy: 2027-05-06 19:00 (Europe/Warsaw)\nPrzewidywany czas trwania: 2 go
- dz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223698/king-szczecin
- -vs-zastal-zielona-gora
-LAST-MODIFIED:20261205T202819Z
+ lejka\nGospodarze: King Szczecin\nGoście: ORLEN Zastal Zielona Góra\nSta
+ tus: Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 223698\nC
+ zas miejscowy: 2027-05-06 19:00 (Europe/Warsaw)\nPrzewidywany czas trwania
+ : 2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223698/king-sz
+ czecin-vs-orlen-zastal-zielona-gora
+LAST-MODIFIED:20261214T140011Z
 LOCATION:Hala SDS 2.0\, Szczecin\, ul. Wąska 16
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-URL:https://plk.pl/mecz/223698/king-szczecin-vs-zastal-zielona-gora
+URL:https://plk.pl/mecz/223698/king-szczecin-vs-orlen-zastal-zielona-gora
 X-AWAY-ID:769
-X-CONTENT-HASH:fba02ca8b0539e701159ae8bdacafdc244e61dfb843cb6def062767ea79
- b77c2
+X-CONTENT-HASH:a933d15c05e319d5002bcc2a07214705e9d02852c948f09cf0644f1f048
+ 8f0b6
 X-GAME-STATUS:scheduled
 X-HOME-ID:943
 X-SEASON:2026/2027

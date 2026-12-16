@@ -570,31 +570,31 @@ BEGIN:VEVENT
 SUMMARY:Coretec Oostende – Zastal
 DTSTART:20261215T193000Z
 DTEND:20261215T214500Z
-DTSTAMP:20260903T225520Z
+DTSTAMP:20261216T083150Z
 UID:fiba-135719@zastal-calendar
-SEQUENCE:1
+SEQUENCE:2
 CATEGORIES:FIBA Europe Cup,Koszykówka,Zastal
 DESCRIPTION:FIBA Europe Cup\nSezon: 2026/2027\nRegular Season · B\nGospod
- arze: Coretec Oostende\nGoście: Zastal Zielona Gora\nStatus: Zaplanowany
- \nStatus źródłowy: INIT\nID źródłowe: 135719\nCzas miejscowy: 2026-1
- 2-15 20:30 (Europe/Brussels)\nPrzewidywany czas trwania: 2 godz. 15 min.\n
- Oficjalne źródło: https://www.fiba.basketball/en/events/fiba-europe-cup
- -26-27/games/135719-BCO-ZIE
-LAST-MODIFIED:20260903T225520Z
+ arze: Coretec Oostende\nGoście: Zastal Zielona Gora\nStatus: Zakończony
+ \nStatus źródłowy: VALID\nID źródłowe: 135719\nCzas miejscowy: 2026-
+ 12-15 20:30 (Europe/Brussels)\nPrzewidywany czas trwania: 2 godz. 15 min.
+ \nOficjalne źródło: https://www.fiba.basketball/en/events/fiba-europe-c
+ up-26-27/games/135719-BCO-ZIE
+LAST-MODIFIED:20261216T083150Z
 LOCATION:COREtec Dôme\, Oostende\, Belgium
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.fiba.basketball/en/events/fiba-europe-cup-26-27/games/1357
  19-BCO-ZIE
 X-AWAY-ID:285088
-X-CONTENT-HASH:facb687b7d2927c12cd58592eb0abd67540a11512b112cc001edd3cbad2
- 8fa51
-X-GAME-STATUS:scheduled
+X-CONTENT-HASH:8394bfde06d9a0901ab1ca6a668bc709c6bb915de31eecc544b569c71fe
+ 53e24
+X-GAME-STATUS:finished
 X-HOME-ID:285308
 X-SEASON:2026/2027
 X-SOURCE:fiba
 X-SOURCE-ID:135719
-X-SOURCE-STATUS:INIT
+X-SOURCE-STATUS:VALID
 X-SOURCE-TIMEZONE:Europe/Brussels
 END:VEVENT
 BEGIN:VEVENT

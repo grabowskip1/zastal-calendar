@@ -601,31 +601,31 @@ BEGIN:VEVENT
 SUMMARY:PGE Start Lublin – Zastal
 DTSTART:20261218T191500Z
 DTEND:20261218T213000Z
-DTSTAMP:20261216T210236Z
+DTSTAMP:20261218T215745Z
 UID:plk-223541@zastal-calendar
-SEQUENCE:6
+SEQUENCE:7
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 11 ko
  lejka\nGospodarze: PGE Start Lublin\nGoście: ORLEN Zastal Zielona Góra\n
- Status: Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 223541
+ Status: Zakończony\nStatus źródłowy: finished\nID źródłowe: 223541
  \nCzas miejscowy: 2026-12-18 20:15 (Europe/Warsaw)\nPrzewidywany czas trwa
  nia: 2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223541/pge-
  start-lublin-vs-orlen-zastal-zielona-gora
-LAST-MODIFIED:20261216T210236Z
+LAST-MODIFIED:20261218T215745Z
 LOCATION:MOSiR Globus\, Lublin\, Kazimierza Wielkiego 8
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://plk.pl/mecz/223541/pge-start-lublin-vs-orlen-zastal-zielona-go
  ra
 X-AWAY-ID:769
-X-CONTENT-HASH:536b84fb2b73049037649460bf8853674c2c47300a68b614c60ac44fe3e
- 1a0b1
-X-GAME-STATUS:scheduled
+X-CONTENT-HASH:23002c3f9684cfb4c252984f97124d2873f1fcc813d57da695ee7c1cefc
+ 4e8aa
+X-GAME-STATUS:finished
 X-HOME-ID:22
 X-SEASON:2026/2027
 X-SOURCE:plk
 X-SOURCE-ID:223541
-X-SOURCE-STATUS:scheduled
+X-SOURCE-STATUS:finished
 X-SOURCE-TIMEZONE:Europe/Warsaw
 END:VEVENT
 BEGIN:VEVENT

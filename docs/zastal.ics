@@ -632,31 +632,31 @@ BEGIN:VEVENT
 SUMMARY:Dinamo Bucharest – Zastal
 DTSTART:20261222T170000Z
 DTEND:20261222T191500Z
-DTSTAMP:20261003T113831Z
+DTSTAMP:20261222T230417Z
 UID:fiba-135721@zastal-calendar
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:FIBA Europe Cup,Koszykówka,Zastal
 DESCRIPTION:FIBA Europe Cup\nSezon: 2026/2027\nRegular Season · B\nGospod
- arze: Dinamo Bucharest\nGoście: Zastal Zielona Gora\nStatus: Zaplanowany
- \nStatus źródłowy: INIT\nID źródłowe: 135721\nCzas miejscowy: 2026-1
- 2-22 19:00 (Europe/Bucharest)\nPrzewidywany czas trwania: 2 godz. 15 min.
+ arze: Dinamo Bucharest\nGoście: Zastal Zielona Gora\nStatus: Zakończony
+ \nStatus źródłowy: VALID\nID źródłowe: 135721\nCzas miejscowy: 2026-
+ 12-22 19:00 (Europe/Bucharest)\nPrzewidywany czas trwania: 2 godz. 15 min.
  \nOficjalne źródło: https://www.fiba.basketball/en/events/fiba-europe-c
  up-26-27/games/135721-DBSC-ZIE
-LAST-MODIFIED:20261003T113831Z
+LAST-MODIFIED:20261222T230417Z
 LOCATION:Arena of Dinamo\, Bucharest\, Romania
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://www.fiba.basketball/en/events/fiba-europe-cup-26-27/games/1357
  21-DBSC-ZIE
 X-AWAY-ID:285088
-X-CONTENT-HASH:b59092e4136c215b2337addc0792ea282e2b9264149b705f98480cba4a8
- ea4b8
-X-GAME-STATUS:scheduled
+X-CONTENT-HASH:97fd78e5b64aec881c318ce3d36935a8b692e28b3712bdf40dc3fc316db
+ dd8ee
+X-GAME-STATUS:finished
 X-HOME-ID:285092
 X-SEASON:2026/2027
 X-SOURCE:fiba
 X-SOURCE-ID:135721
-X-SOURCE-STATUS:INIT
+X-SOURCE-STATUS:VALID
 X-SOURCE-TIMEZONE:Europe/Bucharest
 END:VEVENT
 BEGIN:VEVENT

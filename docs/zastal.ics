@@ -663,30 +663,30 @@ BEGIN:VEVENT
 SUMMARY:Zastal – King Szczecin
 DTSTART:20261226T113000Z
 DTEND:20261226T134500Z
-DTSTAMP:20261214T140011Z
+DTSTAMP:20261226T214743Z
 UID:plk-223549@zastal-calendar
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 12 ko
  lejka\nGospodarze: ORLEN Zastal Zielona Góra\nGoście: King Szczecin\nSta
- tus: Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 223549\nC
- zas miejscowy: 2026-12-26 12:30 (Europe/Warsaw)\nPrzewidywany czas trwania
- : 2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223549/orlen-z
- astal-zielona-gora-vs-king-szczecin
-LAST-MODIFIED:20261214T140011Z
+ tus: Zakończony\nStatus źródłowy: finished\nID źródłowe: 223549\nCz
+ as miejscowy: 2026-12-26 12:30 (Europe/Warsaw)\nPrzewidywany czas trwania:
+  2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223549/orlen-za
+ stal-zielona-gora-vs-king-szczecin
+LAST-MODIFIED:20261226T214743Z
 LOCATION:Centrum Rekreacyjno-Sportowe\, Zielona Góra\, Sulechowska 41
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://plk.pl/mecz/223549/orlen-zastal-zielona-gora-vs-king-szczecin
 X-AWAY-ID:943
-X-CONTENT-HASH:0540f55a2ab3ce0ac041db8c8ec60f4b073d0b32c4f3c4e362cc0ec99b9
- a29e4
-X-GAME-STATUS:scheduled
+X-CONTENT-HASH:e6bfd4fffe9cbf16a758a3a8d08c15a5539e093ea7e807986ea5fe4a75b
+ b6bdc
+X-GAME-STATUS:finished
 X-HOME-ID:769
 X-SEASON:2026/2027
 X-SOURCE:plk
 X-SOURCE-ID:223549
-X-SOURCE-STATUS:scheduled
+X-SOURCE-STATUS:finished
 X-SOURCE-TIMEZONE:Europe/Warsaw
 END:VEVENT
 BEGIN:VEVENT

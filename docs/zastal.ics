@@ -878,27 +878,27 @@ X-SOURCE-TIMEZONE:Europe/Warsaw
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:AMW Arka Gdynia – Zastal
-DTSTART:20270206T163000Z
-DTEND:20270206T184500Z
-DTSTAMP:20261214T140011Z
+DTSTART:20270205T170000Z
+DTEND:20270205T191500Z
+DTSTAMP:20261229T195621Z
 UID:plk-223608@zastal-calendar
-SEQUENCE:4
+SEQUENCE:5
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 19 ko
  lejka\nGospodarze: AMW Arka Gdynia\nGoście: ORLEN Zastal Zielona Góra\nS
  tatus: Zaplanowany\nStatus źródłowy: scheduled\nID źródłowe: 223608
- \nCzas miejscowy: 2027-02-06 17:30 (Europe/Warsaw)\nPrzewidywany czas trwa
+ \nCzas miejscowy: 2027-02-05 18:00 (Europe/Warsaw)\nPrzewidywany czas trwa
  nia: 2 godz. 15 min.\nOficjalne źródło: https://plk.pl/mecz/223608/amw-
  arka-gdynia-vs-orlen-zastal-zielona-gora
-LAST-MODIFIED:20261214T140011Z
+LAST-MODIFIED:20261229T195621Z
 LOCATION:Polsat Plus Arena Gdynia\, Gdynia\, ul. Kazimierza Górskiego 8
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 URL:https://plk.pl/mecz/223608/amw-arka-gdynia-vs-orlen-zastal-zielona-gor
  a
 X-AWAY-ID:769
-X-CONTENT-HASH:447eb45a67ee78d6ef929a9a7f0e8e7b13e5c295ab97e02ec7aff0c38f8
- cef66
+X-CONTENT-HASH:70472ed32a42a24536fb6442dad7c818b0500d315e4fe721146462baf42
+ df5b6
 X-GAME-STATUS:scheduled
 X-HOME-ID:121
 X-SEASON:2026/2027

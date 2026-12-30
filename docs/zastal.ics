@@ -693,17 +693,17 @@ BEGIN:VEVENT
 SUMMARY:Górnik Zamek Książ Wałbrzych – Zastal
 DTSTART:20261230T163000Z
 DTEND:20261230T184500Z
-DTSTAMP:20261214T140011Z
+DTSTAMP:20261230T232817Z
 UID:plk-223557@zastal-calendar
-SEQUENCE:5
+SEQUENCE:6
 CATEGORIES:ORLEN Basket Liga,Koszykówka,Zastal
 DESCRIPTION:ORLEN Basket Liga\nSezon: 2026/2027\nRunda Zasadnicza · 13 ko
  lejka\nGospodarze: Górnik Zamek Książ Wałbrzych\nGoście: ORLEN Zastal
-  Zielona Góra\nStatus: Zaplanowany\nStatus źródłowy: scheduled\nID źr
+  Zielona Góra\nStatus: Zakończony\nStatus źródłowy: finished\nID źr
  ódłowe: 223557\nCzas miejscowy: 2026-12-30 17:30 (Europe/Warsaw)\nPrzewi
  dywany czas trwania: 2 godz. 15 min.\nOficjalne źródło: https://plk.pl/
  mecz/223557/gornik-zamek-ksiaz-walbrzych-vs-orlen-zastal-zielona-gora
-LAST-MODIFIED:20261214T140011Z
+LAST-MODIFIED:20261230T232817Z
 LOCATION:Hala Widowiskowo-Sportowa Aqua Zdrój\, Wałbrzych\, ul. Ratuszow
  a 6
 STATUS:CONFIRMED
@@ -711,14 +711,14 @@ TRANSP:TRANSPARENT
 URL:https://plk.pl/mecz/223557/gornik-zamek-ksiaz-walbrzych-vs-orlen-zasta
  l-zielona-gora
 X-AWAY-ID:769
-X-CONTENT-HASH:8fc2d6891ef4fc88bb3d6285b1be138d93dc698164a7d0482927e7896f9
- 2a7f5
-X-GAME-STATUS:scheduled
+X-CONTENT-HASH:19a0acb472849f0563974295289779a84fce9f307b468dd1d31e09f44fd
+ d36ca
+X-GAME-STATUS:finished
 X-HOME-ID:11296
 X-SEASON:2026/2027
 X-SOURCE:plk
 X-SOURCE-ID:223557
-X-SOURCE-STATUS:scheduled
+X-SOURCE-STATUS:finished
 X-SOURCE-TIMEZONE:Europe/Warsaw
 END:VEVENT
 BEGIN:VEVENT
